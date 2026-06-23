@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+	--underweight: orange;
+	--normal: green;
+	--overweight: lightcoral;
+	--obese: crimson;
+}
+
+*{
+	box-sizing: border-box;
+	padding: 0;
+	margin: 0;
+	font-family: 'Jost', sans-serif;
+}
+.banner{
+	width: 100%;
+	height: 100vh;
+}
+.navbar{
+    font-weight: 700;
+    font-style: normal;
+	width: 85%;
+	margin: auto;
+	padding: 35px 0;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.navbar ul li{
+	list-style: none;
+	display: inline-block;
+	margin: 0 20px;
+	position: relative;
+}
+.navbar ul li a{
+	text-decoration: none;
+	color: #fff;
+	text-transform: uppercase;
+}
+.navbar ul li::after{
+	content: '';
+	width: 0%;
+	height: 3px;
+	background: #03C49B;
+	position: absolute;
+	left: 0;
+	bottom: -10px;
+	transition: 0.5s;
+}
+.navbar ul li:hover::after{
+	width: 100%;
+}
+body.calculation{
+	background: #00175A;
+	display: grid;
+	place-items: center;
+	height: 100vh;
+}
+.container h1{
+	text-align: center;
+}
+.container{
+	width: 90%;
+	max-width: 420px;
+	background: #fff;
+	padding: 1rem;
+	margin-top: 50px;
+	border-radius: 10px;
+	align-items: center;
+	box-shadow: 0 10px 15px rgba(0, 0, 0, 0.25);
+	margin-left: 500px;
+	display: grid;
+	gap: 1rem;
+}
+.calculator{
+	display: grid;
+	gap: 1rem;
+}
+.calculator div{
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+.calculator label{
+	flex: 0 1 120px;
+	font-weight: 600;
+}
+.calculation input{
+	flex: 1;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	padding: 10px;
+	outline-color: #555;
+	font-size: 1.25rem;
+	text-align: center;
+}
+.calculator button{
+	width: 50%;
+	border-radius: 5px;
+	border: none;
+	cursor: pointer;
+	padding: 10px;
+	background: #F2A92A;
+	color: #fff;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+.calculator button[type="reset"]{
+	background: #444;
+}
+.calculator button:hover{
+	filter: brightness(130%);
+}
+.output{
+	text-align: center;
+}
+.output #bmi{
+	font-size: 4rem;
+}
+.output #desc strong{
+	text-transform: uppercase;
+}
+.bmi-scale{
+	display: flex;
+}
+.bmi-scale div{
+	flex: 1;
+	text-align: center;
+	text-transform: uppercase;
+	border-top: 6px solid var(--color);
+	padding: 10px;
+}
+.bmi-scale h4{
+	font-size: 0.75rem;
+	color: slategray;
+}
+.underweight{
+	color: var(--underweight);
+}
+.healthy{
+	color: var(--normal);
+}
+.overweight{
+	color: var(--overweight);
+}
+.obese{
+	color: var(--obese);
+}
