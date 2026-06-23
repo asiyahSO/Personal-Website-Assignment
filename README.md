@@ -1,4 +1,4 @@
-# Personal-Website-Assignment
+# Personal-Website-Assignment (PHP)
 > A simple multi-page personal website developed using PHP, HTML, and CSS as an individual assignment. This website introduces personal information, interests, education background, and includes a BMI calculator.
 
 # Screenshots
